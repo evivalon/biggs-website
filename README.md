@@ -1,1 +1,1 @@
-# biggs-website
+BIGGS client review update, 2026-12-06. Deploy to preview only. Replace repository files with these files and DELETE old menu.js (contains obsolete third-party menu data). Pending: owner-approved menu, specials, Square URLs, photo permissions, signed agreement, payment and DNS access. Do not connect production domain yet.
