@@ -1,12 +1,19 @@
 /* BIGG's menu gallery — dependency-free add-on. Edit the configuration below. */
 (() => {
   'use strict';
+  // Replace descriptive labels with owner-approved dish names when supplied.
   const galleries = {
-    rustic: { title: 'Rustic Sandwiches', items: [] },
-    land: { title: 'From the Land', items: [] },
-    third: { title: 'Menu Selections', items: [] }
+    rustic: { title: 'Rustic Sandwiches', items: [
+      { name: 'Toasted sandwich with chips', image: 'assets/sandwich-hd.webp' }
+    ] },
+    seafood: { title: 'Seafood Specialties', items: [
+      { name: 'Seafood platter', image: 'assets/seafood-hd.webp' },
+      { name: 'Clams with lemon', image: 'assets/clams-hd.webp' }
+    ] },
+    land: { title: 'From the Land', items: [
+      { name: 'Golden entrée with citrus and capers', image: 'assets/chicken-hd.webp' }
+    ] }
   };
-  // Example item: { name: 'Actual dish name', image: 'images/menu/rustic/dish.webp', description: 'Optional description' }
   function init() {
     if (document.getElementById('biggs-menu-gallery')) return;
     const style = document.createElement('style');

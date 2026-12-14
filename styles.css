@@ -131,3 +131,8 @@ html{scroll-padding-top:100px}
 .features-empty{text-align:center;color:#5f665c;line-height:1.7}.features-empty a{color:#20372b;text-underline-offset:3px}
 @media(max-width:900px){#chef-features-grid[data-count]{grid-template-columns:repeat(2,minmax(0,1fr))}#chef-features-grid[data-count="1"]{grid-template-columns:minmax(0,540px)}}
 @media(max-width:600px){#chef-features-grid[data-count]{grid-template-columns:minmax(0,1fr)}.feature-body{padding:18px}}
+
+/* Category gallery affordance */
+.dish[data-gallery]{cursor:pointer}
+.dish[data-gallery]:focus-visible{outline:3px solid #a57c42;outline-offset:4px}
+.dish-gallery-link{display:block;margin-top:12px;font-weight:700;color:#233a2e;text-decoration:underline;text-underline-offset:3px}
