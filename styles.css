@@ -138,7 +138,7 @@ html{scroll-padding-top:100px}
 .dish-gallery-link{display:block;margin-top:12px;font-weight:700;color:#233a2e;text-decoration:underline;text-underline-offset:3px}
 
 /* December 20: restaurant photo archive */
-.hero-image{background-image:url('assets/food/seared-entree.webp')}
+.hero-image{background-image:url('assets/food/sliced-meat-pasta.webp')}
 .hero-photo-card img{object-position:center 50%}
 .menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .dish-caption .dish-gallery-link{margin-top:0}
