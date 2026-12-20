@@ -136,3 +136,26 @@ html{scroll-padding-top:100px}
 .dish[data-gallery]{cursor:pointer}
 .dish[data-gallery]:focus-visible{outline:3px solid #a57c42;outline-offset:4px}
 .dish-gallery-link{display:block;margin-top:12px;font-weight:700;color:#233a2e;text-decoration:underline;text-underline-offset:3px}
+
+/* December 20: restaurant photo archive */
+.hero-image{background-image:url('assets/food/seared-entree.webp')}
+.hero-photo-card img{object-position:center 50%}
+.menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dish-caption .dish-gallery-link{margin-top:0}
+.gallery-showcase{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.gallery-showcase figure{margin:0;min-width:0}
+.gallery-photo{border:0;padding:0;background:transparent;width:100%;cursor:zoom-in;display:block;overflow:hidden;border-radius:4px}
+.gallery-photo img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;transition:transform .3s}
+.gallery-photo:hover img{transform:scale(1.04)}
+.gallery-photo:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.gallery-showcase figcaption{font:500 15px/1.35 'Playfair Display',Georgia,serif;padding-top:9px;color:var(--forest)}
+.gallery-all{display:flex;justify-content:center;margin-top:28px}
+.gallery-all button{background:transparent;cursor:pointer}
+@media(max-width:900px){.gallery-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.menu-grid{grid-template-columns:1fr}.gallery-showcase{gap:16px 10px}.gallery-showcase figcaption{font-size:14px}.hero-photo-card img{object-position:center 50%}}
+
+/* Signed scope: exactly three homepage category cards. */
+@media(min-width:681px) and (max-width:900px){.menu-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.dish-caption{padding:16px}.dish-caption h3{font-size:22px}}
+#biggs-menu-gallery .bg-price{font-weight:700;margin:8px 0}
+#biggs-menu-gallery .bg-card-price,#biggs-menu-gallery .bg-card-note{margin:0;padding:0 15px 13px;color:#4b5148;font-size:13px;line-height:1.4}
+#biggs-menu-gallery .bg-review{color:#654d31;font-size:13px;line-height:1.5}

@@ -1,19 +1,275 @@
 /* BIGG's menu gallery — dependency-free add-on. Edit the configuration below. */
 (() => {
   'use strict';
-  // Replace descriptive labels with owner-approved dish names when supplied.
+  // Preview content: owner must approve names, photos, descriptions and optional prices before launch.
+  // Each item may include a price string, e.g. "$12", and a description; omit until approved.
   const galleries = {
-    rustic: { title: 'Rustic Sandwiches', items: [
-      { name: 'Toasted sandwich with chips', image: 'assets/sandwich-hd.webp' }
-    ] },
-    seafood: { title: 'Seafood Specialties', items: [
-      { name: 'Seafood platter', image: 'assets/seafood-hd.webp' },
-      { name: 'Clams with lemon', image: 'assets/clams-hd.webp' }
-    ] },
-    land: { title: 'From the Land', items: [
-      { name: 'Golden entrée with citrus and capers', image: 'assets/chicken-hd.webp' }
-    ] }
-  };
+  "land": {
+    "title": "From the Land",
+    "items": [
+      {
+        "name": "Braised Oxtail Stroganoff",
+        "image": "assets/food/braised-oxtail-stroganoff.webp",
+        "thumb": "assets/food/braised-oxtail-stroganoff-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Holiday Pappardelle al Ragù Bianco",
+        "image": "assets/food/holiday-pappardelle.webp",
+        "thumb": "assets/food/holiday-pappardelle-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Brandied Cognac Chicken Livers",
+        "image": "assets/food/cognac-chicken-livers.webp",
+        "thumb": "assets/food/cognac-chicken-livers-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      }
+    ]
+  },
+  "rustic": {
+    "title": "Rustic Sandwiches",
+    "items": [
+      {
+        "name": "Award-Winning Italian Sandwich",
+        "image": "assets/food/award-winning-italian.webp",
+        "thumb": "assets/food/award-winning-italian-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Rustic Sandwich with Chips",
+        "image": "assets/food/rustic-sandwich-chips.webp",
+        "thumb": "assets/food/rustic-sandwich-chips-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Sauced Sandwich on a Toasted Bun",
+        "image": "assets/food/sauced-bun-sandwich.webp",
+        "thumb": "assets/food/sauced-bun-sandwich-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Powdered Bun Sandwich with Chips",
+        "image": "assets/food/powdered-bun-sandwich.webp",
+        "thumb": "assets/food/powdered-bun-sandwich-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      }
+    ]
+  },
+  "seafood": {
+    "title": "Seafood Specialties",
+    "items": [
+      {
+        "name": "Pan-Seared Fresh Halibut",
+        "image": "assets/food/pan-seared-halibut.webp",
+        "thumb": "assets/food/pan-seared-halibut-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Fall Scallops",
+        "image": "assets/food/fall-scallops.webp",
+        "thumb": "assets/food/fall-scallops-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Shrimp Fra Diavolo",
+        "image": "assets/food/shrimp-fra-diavolo.webp",
+        "thumb": "assets/food/shrimp-fra-diavolo-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Pan-Seared Sea Scallops & Local Shrimp",
+        "image": "assets/food/scallops-local-shrimp.webp",
+        "thumb": "assets/food/scallops-local-shrimp-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      }
+    ]
+  },
+  "all": {
+    "title": "From the BIGG’s Kitchen",
+    "items": [
+      {
+        "name": "Seared entrée with pan sauce and vegetables",
+        "image": "assets/food/seared-entree.webp",
+        "thumb": "assets/food/seared-entree-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Pan-Seared Fresh Halibut",
+        "image": "assets/food/pan-seared-halibut.webp",
+        "thumb": "assets/food/pan-seared-halibut-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Award-Winning Italian Sandwich",
+        "image": "assets/food/award-winning-italian.webp",
+        "thumb": "assets/food/award-winning-italian-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Winter Charcuterie Board",
+        "image": "assets/food/winter-charcuterie-board.webp",
+        "thumb": "assets/food/winter-charcuterie-board-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Holiday Pappardelle al Ragù Bianco",
+        "image": "assets/food/holiday-pappardelle.webp",
+        "thumb": "assets/food/holiday-pappardelle-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Fall Scallops",
+        "image": "assets/food/fall-scallops.webp",
+        "thumb": "assets/food/fall-scallops-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Pumpkin Pot de Crème",
+        "image": "assets/food/pumpkin-pot-de-creme.webp",
+        "thumb": "assets/food/pumpkin-pot-de-creme-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Wild Venison Chili",
+        "image": "assets/food/wild-venison-chili.webp",
+        "thumb": "assets/food/wild-venison-chili-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Braised Oxtail Stroganoff",
+        "image": "assets/food/braised-oxtail-stroganoff.webp",
+        "thumb": "assets/food/braised-oxtail-stroganoff-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Brandied Cognac Chicken Livers",
+        "image": "assets/food/cognac-chicken-livers.webp",
+        "thumb": "assets/food/cognac-chicken-livers-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "BIGG’s Meatballs Pomodoro",
+        "image": "assets/food/meatballs-pomodoro.webp",
+        "thumb": "assets/food/meatballs-pomodoro-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Shrimp Fra Diavolo",
+        "image": "assets/food/shrimp-fra-diavolo.webp",
+        "thumb": "assets/food/shrimp-fra-diavolo-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Pan-Seared Sea Scallops & Local Shrimp",
+        "image": "assets/food/scallops-local-shrimp.webp",
+        "thumb": "assets/food/scallops-local-shrimp-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Roasted Butternut Squash Soup",
+        "image": "assets/food/butternut-squash-soup.webp",
+        "thumb": "assets/food/butternut-squash-soup-thumb.webp",
+        "description": "",
+        "reviewNote": ""
+      },
+      {
+        "name": "Crawfish Étouffée",
+        "image": "assets/food/crawfish-etouffee.webp",
+        "thumb": "assets/food/crawfish-etouffee-thumb.webp",
+        "description": "Illustrative image from BIGG’s Facebook post.",
+        "reviewNote": "Illustrative image; the original Facebook post was labeled AI content. Owner approval pending."
+      },
+      {
+        "name": "Rustic Sandwich with Chips",
+        "image": "assets/food/rustic-sandwich-chips.webp",
+        "thumb": "assets/food/rustic-sandwich-chips-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Sauced Sandwich on a Toasted Bun",
+        "image": "assets/food/sauced-bun-sandwich.webp",
+        "thumb": "assets/food/sauced-bun-sandwich-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Powdered Bun Sandwich with Chips",
+        "image": "assets/food/powdered-bun-sandwich.webp",
+        "thumb": "assets/food/powdered-bun-sandwich-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Sliced Meat over Rustic Pasta",
+        "image": "assets/food/sliced-meat-pasta.webp",
+        "thumb": "assets/food/sliced-meat-pasta-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Herbed Meat Entrée",
+        "image": "assets/food/herbed-meat-entree.webp",
+        "thumb": "assets/food/herbed-meat-entree-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Golden Entrée over Risotto",
+        "image": "assets/food/golden-entree-risotto.webp",
+        "thumb": "assets/food/golden-entree-risotto-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Three Plated Bites",
+        "image": "assets/food/plated-bites.webp",
+        "thumb": "assets/food/plated-bites-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Garden Salad",
+        "image": "assets/food/garden-salad.webp",
+        "thumb": "assets/food/garden-salad-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      },
+      {
+        "name": "Tart with Strawberry and Cream",
+        "image": "assets/food/strawberry-tart.webp",
+        "thumb": "assets/food/strawberry-tart-thumb.webp",
+        "description": "",
+        "reviewNote": "Name pending owner confirmation."
+      }
+    ]
+  }
+};
   function init() {
     if (document.getElementById('biggs-menu-gallery')) return;
     const style = document.createElement('style');
@@ -22,7 +278,7 @@
     const modal = document.createElement('dialog');
     modal.id = 'biggs-menu-gallery';
     modal.setAttribute('aria-labelledby', 'bg-title');
-    modal.innerHTML = `<div class="bg-head"><h2 id="bg-title">Menu Gallery</h2><button type="button" class="bg-close" aria-label="Close gallery">&times;</button></div><div class="bg-grid"></div><div class="bg-view" hidden><button type="button" class="bg-action bg-back">Back to gallery</button><img alt=""><h3 class="bg-caption"></h3><p class="bg-description"></p><div class="bg-nav"><button type="button" class="bg-action bg-prev">Previous</button><span class="bg-count" aria-live="polite"></span><button type="button" class="bg-action bg-next">Next</button></div></div>`;
+    modal.innerHTML = `<div class="bg-head"><h2 id="bg-title">Menu Gallery</h2><button type="button" class="bg-close" aria-label="Close gallery">&times;</button></div><div class="bg-grid"></div><div class="bg-view" hidden><button type="button" class="bg-action bg-back">Back to gallery</button><img alt=""><h3 class="bg-caption"></h3><p class="bg-description" hidden></p><p class="bg-price" hidden></p><p class="bg-review" hidden></p><div class="bg-nav"><button type="button" class="bg-action bg-prev">Previous</button><span class="bg-count" aria-live="polite"></span><button type="button" class="bg-action bg-next">Next</button></div></div>`;
     document.body.append(modal);
     const $ = s => modal.querySelector(s);
     const grid = $('.bg-grid'), view = $('.bg-view'), photo = $('.bg-view img');
@@ -32,11 +288,12 @@
     function show(i) {
       if (!items.length) return;
       index = ((i % items.length) + items.length) % items.length;
+      lastCard = grid.children[index] || lastCard;
       const item = items[index];
       grid.hidden = true; view.hidden = false;
       photo.alt = item.name; photo.src = item.image;
       $('.bg-caption').textContent = item.name;
-      $('.bg-description').textContent = item.description || '';
+      for (const [selector, value] of [['.bg-description',item.description],['.bg-price',item.price],['.bg-review',item.reviewNote]]) { const el=$(selector); el.textContent=typeof value==='string'?value:''; el.hidden=!el.textContent; }
       $('.bg-count').textContent = `${index + 1} / ${items.length}`;
       $('.bg-prev').disabled = $('.bg-next').disabled = items.length < 2;
     }
@@ -49,11 +306,16 @@
       if (!items.length) { const p = document.createElement('p'); p.className = 'bg-empty'; p.textContent = 'Food photography coming soon.'; grid.append(p); }
       items.forEach((item, i) => {
         const card = document.createElement('button'); card.type = 'button'; card.className = 'bg-card';
-        const img = document.createElement('img'); img.alt = item.name; img.loading = 'lazy'; imageError(img); img.src = item.image;
+        const img = document.createElement('img'); img.alt = item.name; img.loading = 'lazy'; imageError(img); img.src = item.thumb || item.image;
         const label = document.createElement('h3'); label.textContent = item.name;
-        card.append(img, label); card.addEventListener('click', () => { lastCard = card; show(i); $('.bg-back').focus(); }); grid.append(card);
+        card.append(img, label);
+        if (typeof item.price === 'string' && item.price.trim()) { const price=document.createElement('p');price.className='bg-card-price';price.textContent=item.price;card.append(price); }
+        if (item.reviewNote) {const note=document.createElement('p');note.className='bg-card-note';note.textContent=item.reviewNote;card.append(note);}
+        card.addEventListener('click', () => { lastCard = card; show(i); $('.bg-back').focus(); }); grid.append(card);
       });
-      if (!modal.open) modal.showModal(); $('.bg-close').focus();
+      if (!modal.open) modal.showModal();
+      if (trigger.dataset.galleryIndex !== undefined) { const selected = Number(trigger.dataset.galleryIndex); if (Number.isInteger(selected) && selected >= 0 && selected < items.length) { lastCard = grid.children[selected]; show(selected); } }
+      $('.bg-close').focus();
     }
     $('.bg-close').addEventListener('click', () => modal.close());
     $('.bg-back').addEventListener('click', () => { view.hidden = true; grid.hidden = false; (lastCard || $('.bg-close')).focus(); });
